@@ -1,0 +1,16 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}Data Diri{% endblock %}
+
+{% block content %}
+<h1>Data Diri</h1>
+
+<ul>
+    <li><strong>Nama:</strong> Nia</li>
+    <li><strong>Tempat, Tanggal Lahir:</strong> Megabahari, 26 Januari 2003</li>
+    <li><strong>Hobi:</strong> Membaca, Menulis, Mendengarkan Musik</li>
+    <li><strong>Pekerjaan:</strong> Mahasiswa</li>
+</ul>
+
+<img src="{{ url_for('static', filename='nia.jpg') }}" width="200">
+{% endblock %}
